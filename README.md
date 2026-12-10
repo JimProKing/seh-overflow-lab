@@ -30,6 +30,7 @@ SEH 레코드를 덮어 EIP를 가져오고, POP POP RET으로 스택의 셸코�
 | `seh_lab.c` | 취약 프로그램 소스 |
 | `build.bat` | 빌드 스크립트 (x86, GS·SafeSEH·ASLR·DEP 끔) |
 | `lab.py` | 실습 도우미. payload.bin 생성, 오프셋 계산, 주소 검사, 정답지(`trace`) |
+| [`lab_py_해설.md`](lab_py_해설.md) | `lab.py` 를 덩어리별로 풀어 쓴 문서. PE 분석, 셸코드 조립, 미니 디버거(`trace`) |
 | `images/` | 설명서의 도면과 단계 카드 이미지 |
 
 `seh_lab.exe` 는 저장소에 없다. `build.bat` 으로 직접 빌드한다.
