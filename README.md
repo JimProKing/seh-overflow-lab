@@ -12,9 +12,9 @@ SEH 레코드를 덮어 EIP를 가져오고, POP POP RET으로 스택의 셸코�
 
 > 교육용이다. 직접 빌드한 `seh_lab.exe` 를 대상으로, 보호기법을 일부러 끈 상태에서만 동작한다.
 
-**바로 시작:** [실습설명서 사이트](https://jimproking.github.io/seh-overflow-lab/) (체크·기록표가 되는 버전) · [`실습설명서.md`](실습설명서.md) (GitHub 에서 바로 읽기) · [영상으로 보기 (YouTube)](https://www.youtube.com/watch?v=rMIHoKxGnTs)
+**바로 시작:** [실습설명서 사이트](https://jimproking.github.io/seh-overflow-lab/) (체크·기록표가 되는 버전) · [`실습설명서.md`](실습설명서.md) (GitHub 에서 바로 읽기) · [영상으로 보기 (YouTube)](https://www.youtube.com/watch?v=e6azlsrb_NM)
 
-[![SEH 오버플로우 실습 영상](https://img.youtube.com/vi/rMIHoKxGnTs/hqdefault.jpg)](https://www.youtube.com/watch?v=rMIHoKxGnTs)
+[![SEH 오버플로우 실습 영상](https://img.youtube.com/vi/e6azlsrb_NM/maxresdefault.jpg)](https://www.youtube.com/watch?v=e6azlsrb_NM)
 
 같은 방식으로 만든 다음 실습: [type-confusion-lab](https://github.com/JimProKing/type-confusion-lab)
 
